@@ -28,6 +28,7 @@
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
+                <data android:mimeType="text/plain" />
             </intent-filter>
 
             <!-- 步骤 1: 让应用作为系统的“打开方式”或“分享”选项 -->
